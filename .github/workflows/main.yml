@@ -50,10 +50,10 @@ jobs:
         run: |
           ls -l build/libs
           unzip -l build/libs/observer-*.jar | grep "com/observer/ObserverMod.class"
-          unzip -l build/libs/observer-*.jar | grep "com/observer/boss/ObserverBossEntity.class"
+          unzip -l build/libs/observer-*.jar | grep "com/observer/boss/entity/PerfectCopyEntity.class"
 
       - uses: actions/upload-artifact@v4
         with:
           name: observer-jar
           path: proj/build/libs/observer-*.jar
-
+          
